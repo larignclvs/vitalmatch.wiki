@@ -1,14 +1,14 @@
 ## Paciente
-• Baixar app / acessar site
-• Realiza cadastro, fornecendo informações
-• Avaliação para mapeamento de objetivos, particularidades, localização
-• Solicitação de profissional; escolha da especialidade
-• Recebe a lista de profissionais compatíveis
-• Recebe orçamento personalizado; chat com o profissional
-• Solicita o agendamento
-• Enquanto acompanha, é possível pedir cancelamento, reagendamento
-• Atualização do perfil, para acompanhamento do desenvolvimento do caso do paciente
-• Avaliação do app e do profissional
+* Baixar app / acessar site
+*  Realiza cadastro, fornecendo informações
+*  Avaliação para mapeamento de objetivos, particularidades, localização
+*  Solicitação de profissional; escolha da especialidade
+*  Recebe a lista de profissionais compatíveis
+*  Recebe orçamento personalizado; chat com o profissional
+*  Solicita o agendamento
+*  Enquanto acompanha, é possível pedir cancelamento, reagendamento
+*  Atualização do perfil, para acompanhamento do desenvolvimento do caso do paciente
+*  Avaliação do app e do profissional
 
 ## Profissional
 • Acessa o app / site
