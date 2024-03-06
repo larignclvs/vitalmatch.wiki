@@ -1,4 +1,4 @@
-Definição do projeto
+## Definição do projeto 
 Cenário: Dada a atual demanda crescente por serviços de saúde personalizados e a busca por
 profissionais específicos, um aplicativo de correspondência entre profissionais da saúde e
 usuários pode ser essencial. A pandemia destacou a importância do acesso fácil a serviços de
@@ -13,3 +13,13 @@ de esportes e profissionais com o objetivo de abranger o público-alvo da sua á
 - Exemplos clientes: Fisiculturistas, bariátricos, atletas, pessoas que buscam melhor
 qualidade de vida
 - Profissionais: nutricionistas, personal trainer, fisioterapeutas, nutrólogos
+
+
+
+***
+### Membros
+Aléxia Santa Rosa Suares          RA: 24.122.017-7  <br>
+Gabrielle Mitie Suzuke Tenguan    RA: 24.122.022-7  <br>
+Larissa Gonçalves da Silva        RA: 22
+
+
