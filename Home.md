@@ -1,3 +1,8 @@
+
+![logotipo_VM](https://github.com/larignclvs/vitalmatch/assets/99052048/ad62996e-c39e-4469-8b1a-fbfa8855d2f6)
+
+
+
 ## Definição do projeto 
 Cenário: Dada a atual demanda crescente por serviços de saúde personalizados e a busca por
 profissionais específicos, um aplicativo de correspondência entre profissionais da saúde e
