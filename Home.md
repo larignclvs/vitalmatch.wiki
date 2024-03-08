@@ -11,13 +11,14 @@ saúde, e as pessoas procuram soluções convenientes. Além disso, muitos profi
 saúde enfrentam desafios para atrair clientes. Um aplicativo que facilite a conexão entre
 ambos, oferecendo conveniência e escolha, poderia atender a uma necessidade significativa no
 cenário atual. <br>
+***
 **Objetivo:** unir profissionais da saúde com pacientes que busquem algum tipo de especialidade
-levando em consideração seus objetivos de saúde no meio esportivo de forma personalizada
-- **Público-alvo:** pessoas que necessitam de acompanhamento profissional para prática
-de esportes e profissionais com o objetivo de abranger o público-alvo da sua área
-- **Exemplos clientes:** Fisiculturistas, bariátricos, atletas, pessoas que buscam melhor
-qualidade de vida
-- **Profissionais:** nutricionistas, personal trainer, fisioterapeutas, nutrólogos
+levando em consideração seus objetivos de saúde no meio esportivo de forma personalizada <br>
+ - **Público-alvo:** pessoas que necessitam de acompanhamento profissional para prática
+de esportes e profissionais com o objetivo de abranger o público-alvo da sua área <br>
+    - **Exemplos de clientes:** Fisiculturistas, bariátricos, atletas, pessoas que buscam melhor
+qualidade de vida <br>
+    - **Exemplos de profissionais:** nutricionistas, personal trainer, fisioterapeutas, nutrólogos
 
 
 
