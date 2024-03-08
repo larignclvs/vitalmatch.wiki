@@ -1,5 +1,5 @@
 ## Processo de cadastro de paciente
-![image](https://github.com/larignclvs/vitalmatch/assets/109398181/a8db65bd-8483-4af7-8dcf-b4e228060b1a)
+![image](https://github.com/larignclvs/vitalmatch/assets/109398181/7a286c33-f8ea-4cf7-8ade-fb936de255cf)
 
 ## Processo de cadastro de profissionais 
 ![image](https://github.com/larignclvs/vitalmatch/assets/109398181/4a422c0f-3d1a-4134-b9f8-17265c9b35cf)
