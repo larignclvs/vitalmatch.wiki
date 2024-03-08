@@ -10,7 +10,7 @@ usuários pode ser essencial. A pandemia destacou a importância do acesso fáci
 saúde, e as pessoas procuram soluções convenientes. Além disso, muitos profissionais de
 saúde enfrentam desafios para atrair clientes. Um aplicativo que facilite a conexão entre
 ambos, oferecendo conveniência e escolha, poderia atender a uma necessidade significativa no
-cenário atual.
+cenário atual. <br>
 **Objetivo:** unir profissionais da saúde com pacientes que busquem algum tipo de especialidade
 levando em consideração seus objetivos de saúde no meio esportivo de forma personalizada
 - **Público-alvo:** pessoas que necessitam de acompanhamento profissional para prática
@@ -25,6 +25,6 @@ qualidade de vida
 ### Membros
 Aléxia Santa Rosa Suares          RA: 24.122.017-7  <br>
 Gabrielle Mitie Suzuke Tenguan    RA: 24.122.022-7  <br>
-Larissa Gonçalves da Silva        RA: 22
+Larissa Gonçalves da Silva        RA: 24.222.082.0
 
 
