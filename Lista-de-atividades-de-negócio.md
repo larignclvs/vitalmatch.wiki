@@ -1,33 +1,28 @@
 ## Paciente
-* Baixar app / acessar site
-*  Realiza cadastro, fornecendo informações
-*  Avaliação para mapeamento de objetivos, particularidades, localização
-*  Solicitação de profissional; escolha da especialidade
-*  Recebe a lista de profissionais compatíveis
-*  Recebe orçamento personalizado; chat com o profissional
-*  Solicita o agendamento
-*  Atualização do perfil, para acompanhamento do desenvolvimento do caso do paciente
-*  Avaliação do app e do profissional
+*  Baixar app / acessar site
+*  Realizar cadastro, fornecendo informações
+*  Validação dos documentos
+*  Responder questionário de necessidades do paciente
+*  Escolha do profissional 
+*  Escolhe uma das datas disponíveis para consulta
+*  Avaliação do profissional
 
 ## Profissional
-* Acessa o app / site
-*  Realiza cadastro, fornecendo informações
-*  Avaliação das competências para validação de aptidão
-*  Preenchimento do formulário com as suas especialidades
-*  Direcionado possíveis pacientes que sejam compatíveis com seu perfil
-*  Agendamento de consulta
-*  Avaliação prévia do caso
-*  Acompanhamento do status da consulta
-*  Acompanhamento da evolução remotamente do paciente pela plataforma durante as
-* consultas
-*  Avaliação do app 
+*  Acessar o app / site
+*  Realizar cadastro, fornecendo informações
+*  Enviar documentos 
+*  Preencher o formulário com as suas especialidades
 
 ## VitalMatch
-* Manter uma base de dados com profissionais aptos e possíveis pacientes
+* Validar os documentos do paciente e do profissional
+* Envia o formulário a ser preenchido mapeando as habilidades do profissional
 * Envia o formulário a ser preenchido mapeando as necessidades do paciente
-* Avaliação da aptidão dos profissionais
-* Recebe solicitação de atendimentos
-*  Analisa os detalhes fornecidos por ambos e analisa a compatibilidade baseado em objetivos, localidades
+* Validação dos documentos 
+* Validação profissional 
+* Liberar a área do profissional e do paciente 
+* Manter uma base de dados com profissionais aptos e possíveis pacientes
+*  Analisa os detalhes fornecidos por ambos e analisa a compatibilidade
+* Sugere especialistas compatíveis com o perfil dos pacientes
 *  Fornece orçamento com base nos dados do profissional
 *  Agendamento
 *  Mantém ambos informados sobre a consulta
