@@ -4,20 +4,20 @@
 
 
 ## Definição do projeto 
-Cenário: Dada a atual demanda crescente por serviços de saúde personalizados e a busca por
+**Cenário:** Dada a atual demanda crescente por serviços de saúde personalizados e a busca por
 profissionais específicos, um aplicativo de correspondência entre profissionais da saúde e
 usuários pode ser essencial. A pandemia destacou a importância do acesso fácil a serviços de
 saúde, e as pessoas procuram soluções convenientes. Além disso, muitos profissionais de
 saúde enfrentam desafios para atrair clientes. Um aplicativo que facilite a conexão entre
 ambos, oferecendo conveniência e escolha, poderia atender a uma necessidade significativa no
 cenário atual.
-Objetivo: unir profissionais da saúde com pacientes que busquem algum tipo de especialidade
+**Objetivo:** unir profissionais da saúde com pacientes que busquem algum tipo de especialidade
 levando em consideração seus objetivos de saúde no meio esportivo de forma personalizada
-- Público-alvo: pessoas que necessitam de acompanhamento profissional para prática
+- **Público-alvo:** pessoas que necessitam de acompanhamento profissional para prática
 de esportes e profissionais com o objetivo de abranger o público-alvo da sua área
-- Exemplos clientes: Fisiculturistas, bariátricos, atletas, pessoas que buscam melhor
+- **Exemplos clientes:** Fisiculturistas, bariátricos, atletas, pessoas que buscam melhor
 qualidade de vida
-- Profissionais: nutricionistas, personal trainer, fisioterapeutas, nutrólogos
+- **Profissionais:** nutricionistas, personal trainer, fisioterapeutas, nutrólogos
 
 
 
