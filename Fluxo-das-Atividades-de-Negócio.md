@@ -4,4 +4,15 @@
 
 
 ## Identificação de compatibilidade entre profissional e paciente 
-![image](https://github.com/larignclvs/vitalmatch/assets/99052048/2c017c8f-45b3-4834-bea0-a61fcaa60cc6)
+![image](https://github.com/larignclvs/vitalmatch/assets/99052048/d0f9bf9f-a977-405c-8b91-a357a9ca02f5)
+
+
+
+
+
+
+
+## Avaliação 
+![image](https://github.com/larignclvs/vitalmatch/assets/99052048/76ef73b8-fb8f-4405-a7c1-0b3809e19004)
+
+
