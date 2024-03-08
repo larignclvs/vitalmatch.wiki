@@ -6,7 +6,6 @@
 *  Recebe a lista de profissionais compatíveis
 *  Recebe orçamento personalizado; chat com o profissional
 *  Solicita o agendamento
-*  Enquanto acompanha, é possível pedir cancelamento, reagendamento
 *  Atualização do perfil, para acompanhamento do desenvolvimento do caso do paciente
 *  Avaliação do app e do profissional
 
