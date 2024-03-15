@@ -4,5 +4,4 @@
 3. Identificação da necessidade do cliente.
 4. Identificação da compatibilidade dos perfis. 
 5. Agendamento de consulta
-6. Pagamento do profissional
-7. Avaliação do profissional 
+6. Avaliação do profissional 
