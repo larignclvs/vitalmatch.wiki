@@ -11,6 +11,21 @@ Identificação de compatibilidade entre profissional e paciente e avaliação d
 ![image](https://github.com/larignclvs/vitalmatch/assets/109398181/c3d9d26b-8cf7-4476-abe2-84ecf8c4cdd4)
 ![image](https://github.com/larignclvs/vitalmatch/assets/109398181/210ca098-0662-4cd7-b670-9bc584cb9555)
 ![image](https://github.com/larignclvs/vitalmatch/assets/109398181/c25fb07c-079b-4571-9ec2-cb291d007607)
+![image](https://github.com/larignclvs/vitalmatch/assets/109398181/a37f1981-f288-4438-8080-f151a96dec3f)
+![image](https://github.com/larignclvs/vitalmatch/assets/109398181/dc54985a-cfa1-4420-b9fe-a3ffb44f27e3)
+![image](https://github.com/larignclvs/vitalmatch/assets/109398181/9c92ac68-0e62-4966-837c-997b19748812)
+![image](https://github.com/larignclvs/vitalmatch/assets/109398181/43698c24-7382-4541-9660-f6a3bec90b81)
+![image](https://github.com/larignclvs/vitalmatch/assets/109398181/39bbdfc2-35be-4776-a1b7-61fb4fb0ce5a)
+![image](https://github.com/larignclvs/vitalmatch/assets/109398181/90762f46-3b94-4f32-bff8-75a83b4158e0)
+
+
+
+
+
+
+
+
+
 
 
 
