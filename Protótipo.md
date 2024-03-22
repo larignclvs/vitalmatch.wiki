@@ -1,6 +1,6 @@
-Cadastro do profissional e paciente, tela de início e login - Aléxia Suares
-Validação dos profissionais na plataforma e agendamento de consulta - Larissa Gonçalves
-Identificação de compatibilidade entre profissional e paciente e avaliação do profissional - Gabrielle Mitie
+* Cadastro do profissional e paciente, tela de início e login - Aléxia Suares
+* Validação dos profissionais na plataforma e agendamento de consulta - Larissa Gonçalves
+* Identificação de compatibilidade entre profissional e paciente e avaliação do profissional - Gabrielle Mitie
 
 ![image](https://github.com/larignclvs/vitalmatch/assets/109398181/6f473382-97cf-47d9-af50-6491cd7d4283)
 ![image](https://github.com/larignclvs/vitalmatch/assets/109398181/b196736c-a2eb-4c28-97d1-e6b4999a5c52)
