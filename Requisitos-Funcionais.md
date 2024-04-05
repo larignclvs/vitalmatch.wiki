@@ -1,4 +1,4 @@
-## Requisitos Funcionais do Paciente
+## Requisitos Funcionais para o Paciente
 * RF01: O sistema deve perguntar se o usuário é paciente ou profissional 
 * RF02: O sistema deve solicitar o usuário e a senha para realizar o login ou solicitar outras informações para um novo cadastro
 * RF03: O sistema deve solicitar o envio de documentos 
@@ -12,7 +12,7 @@
 * RF11: O sistema deve solicitar o preenchimento do questionário da avaliação
 * RF12: O sistema deve confirmar o envio da avaliação. 
 
-## Requisitos Funcionais do Profissional
+## Requisitos Funcionais para o Profissional
 * RF01: O sistema deve perguntar se o usuário é paciente ou profissional 
 * RF02: O sistema deve solicitar o usuário e a senha para realizar o login ou solicitar outras informações para um novo cadastro
 * RF03: O sistema deve solicitar o envio de documentos 
