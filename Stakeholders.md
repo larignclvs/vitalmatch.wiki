@@ -3,4 +3,4 @@
 * Fisioterapeutas
 * Personal Trainer
 * Nutricionistas
-* Donos de clínicas 
+* Donos de clínicas que utilizam o app 
